@@ -1,0 +1,56 @@
+{
+  "visit1": {
+    "age": 30,
+    "bmi": 25.0,
+    "amh_or_afc": {
+      "AMH": 0.6,
+      "AFC": 6
+    },
+    "left_sizes": [
+      3.0
+    ],
+    "left_counts": [
+      2
+    ],
+    "right_sizes": [
+      3.0
+    ],
+    "right_counts": [
+      2
+    ],
+    "dose_rFSH": 150.0,
+    "dose_HMG": 75.0,
+    "duration": 5,
+    "cetrorelix": false,
+    "trigger_shot": false,
+    "dose_accuracy": null,
+    "duration_accuracy": null
+  },
+  "visit2": {
+    "age": 30,
+    "bmi": 25.0,
+    "amh_or_afc": {
+      "AMH": 0.6,
+      "AFC": 6
+    },
+    "left_sizes": [
+      8.0
+    ],
+    "left_counts": [
+      2
+    ],
+    "right_sizes": [
+      8.0
+    ],
+    "right_counts": [
+      1
+    ],
+    "dose_rFSH": 150.0,
+    "dose_HMG": 75.0,
+    "duration": 2,
+    "cetrorelix": false,
+    "trigger_shot": false,
+    "dose_accuracy": null,
+    "duration_accuracy": null
+  }
+}

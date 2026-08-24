@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/patients/
+node_modules/
+dist/
+.DS_Store
